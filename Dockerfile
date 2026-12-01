@@ -1,8 +1,8 @@
 # renovate: datasource=github-tags depName=cloudogu/base extractVersion=^v?(?<version>.*)$
 FROM registry.cloudogu.com/official/base:3.24.4-1 AS swaggerui
 # renovate: datasource=github-tags depName=swagger-api/swagger-ui extractVersion=^v(?<version>.*)$
-ENV SWAGGERUI_VERSION=5.35.0
-ENV SWAGGERUI_SHA256=3d45cd8edc920a4a37f6c0d6d8b222c104c393ece1bc3ea5ff2bf37597044b50
+ENV SWAGGERUI_VERSION=5.36.0
+ENV SWAGGERUI_SHA256=f903f3c3bc68f0996528c129a030328f85e17a5b8802efad40b969f53571da69
 RUN apk add --no-cache curl
 RUN curl --fail --silent --show-error --location --retry 3 https://github.com/swagger-api/swagger-ui/archive/refs/tags/v${SWAGGERUI_VERSION}.zip -o /tmp/swagger-ui.zip \
  && echo "${SWAGGERUI_SHA256}  /tmp/swagger-ui.zip" | sha256sum -c -
@@ -11,7 +11,7 @@ RUN unzip /tmp/swagger-ui.zip -d /tmp && mv /tmp/swagger-ui-${SWAGGERUI_VERSION}
 # renovate: datasource=github-tags depName=cloudogu/base extractVersion=^v?(?<version>.*)$
 FROM registry.cloudogu.com/official/base:3.24.4-1
 LABEL NAME="official/swaggerui" \
-      VERSION="5.35.0-1" \
+      VERSION="5.36.0-1" \
       maintainer="hello@cloudogu.com"
 
 ENV SERVICE_TAGS=webapp \

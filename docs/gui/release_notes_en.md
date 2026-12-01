@@ -6,6 +6,10 @@ Technical details on a release can be found in the corresponding [Changelog](htt
 
 ## [Unreleased]
 
+## [v5.36.0-1] - 2026-12-01
+### Changed
+- Upgrade Swagger UI to v5.36.0
+
 ## [v5.35.0-1] - 2026-11-18
 ### Changed
 - Upgrade Swagger UI to v5.35.0
