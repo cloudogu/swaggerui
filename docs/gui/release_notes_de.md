@@ -2,7 +2,7 @@
 
 Im Folgenden finden Sie die Release Notes für das Swagger UI-Dogu. 
 
-Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://docs.cloudogu.com/de/docs/dogus/swaggerui/CHANGELOG/).
+Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://docs.cloudogu.com/de/ecosystem/development-manual/dogus/swagger-ui/changelog).
 
 ## [Unreleased]
 
