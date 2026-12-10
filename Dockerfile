@@ -1,9 +1,9 @@
 # renovate: datasource=github-tags depName=cloudogu/base extractVersion=^v?(?<version>.*)$
 FROM registry.cloudogu.com/official/base:3.24.4-1 AS downloader
 # renovate: datasource=github-tags depName=swagger-api/swagger-ui extractVersion=^v(?<version>.*)$
-ARG SWAGGERUI_VERSION=5.36.0
+ARG SWAGGERUI_VERSION=5.35.0
 ARG SWAGGERUI_URL=https://github.com/swagger-api/swagger-ui/archive/refs/tags/v${SWAGGERUI_VERSION}.zip
-ARG SWAGGERUI_CHECKSUM=f903f3c3bc68f0996528c129a030328f85e17a5b8802efad40b969f53571da69
+ARG SWAGGERUI_CHECKSUM=3d45cd8edc920a4a37f6c0d6d8b222c104c393ece1bc3ea5ff2bf37597044b50
 RUN apk add --no-cache curl
 RUN curl --fail --silent --show-error --location --retry 3 "${SWAGGERUI_URL}" -o /tmp/swagger-ui.zip \
  && echo "${SWAGGERUI_CHECKSUM}  /tmp/swagger-ui.zip" | sha256sum -c -
