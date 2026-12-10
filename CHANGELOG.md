@@ -6,6 +6,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
+### Changed
+- [#186] Let Renovate update the download checksum in the Dockerfile together with the Swagger UI version
+- [#186] Update Makefiles to v11.5.0
 
 ## [v5.36.0-1] - 2026-12-01
 ### Changed

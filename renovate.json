@@ -63,6 +63,24 @@
         "registry.cloudogu.com/official/base"
       ],
       "enabled": false
+    },
+    {
+      "description": "Update download checksums in Dockerfile",
+      "matchManagers": [
+        "custom.regex"
+      ],
+      "matchFileNames": [
+        "**/[Dd]ockerfile*"
+      ],
+      "postUpgradeTasks": {
+        "commands": [
+          "make update-dockerfile-checksums"
+        ],
+        "fileFilters": [
+          "**/[Dd]ockerfile*"
+        ],
+        "executionMode": "branch"
+      }
     }
   ]
 }
