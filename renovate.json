@@ -81,6 +81,15 @@
         ],
         "executionMode": "branch"
       }
+    },
+    {
+      "description": "Never block the main application update by PR or branch limits",
+      "matchDepNames": [
+        "swagger-api/swagger-ui"
+      ],
+      "branchConcurrentLimit": 0,
+      "prConcurrentLimit": 0,
+      "prHourlyLimit": 0
     }
   ]
 }
